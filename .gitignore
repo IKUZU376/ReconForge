@@ -1,0 +1,17 @@
+# Generated scan output
+output/*
+reports/*
+
+# Keep folders
+!output/.gitkeep
+!reports/.gitkeep
+
+# Python cache
+__pycache__/
+*.pyc
+
+# IDE files
+.vscode/
+
+# Linux junk
+.DS_Store
